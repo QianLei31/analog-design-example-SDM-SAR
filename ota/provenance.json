@@ -1,0 +1,7 @@
+{
+  "source": "E:\\Qoder_proj\\analog-design-bench\\tasks\\sky130-telescopic-cascode-ota-pvt-fix\\solution\\circuit.spi",
+  "source_sha256": "fde5fcfa7af633d6d4bd627286a45e6b0c596a0a615445f435d7e9ffe0e385ea",
+  "model_library": "E:/Qoder_proj/sky130_pdk/sky130/continuous/sky130.lib.spice",
+  "simulator_url": "https://downloads.sourceforge.net/project/ngspice/ng-spice-rework/old-releases/46/ngspice-46_64.7z",
+  "source_license": "CC BY-NC 4.0 (benchmark content; see original repository LICENSES)"
+}

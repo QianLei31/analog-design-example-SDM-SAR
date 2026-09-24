@@ -1,0 +1,68 @@
+{
+  "status": "running",
+  "started_utc": "2026-09-22T10:02:34.861803Z",
+  "coordinator_pid": 2456,
+  "batch": "/project/BMI_SMIC180BCDM/qianl21/SKY130_SDM_100dB_20kHz/project/spectre/results/accuracy_20260922T100234Z",
+  "cycles": 320,
+  "warmup": 64,
+  "expected_retained_samples": 256,
+  "stop_s": 6.35e-05,
+  "threads_per_stage": 2,
+  "maximum_total_simulator_threads": 6,
+  "timeout_per_stage_s": 43200,
+  "automatic_early_stop_on_warnings": false,
+  "stages": {
+    "baseline": {
+      "pid": 2497,
+      "settings": {
+        "reltol": 0.0001,
+        "vabstol": 1e-07,
+        "iabstol": 1e-12,
+        "maxstep": 1e-09,
+        "errpreset": "moderate",
+        "method": "gear2only",
+        "lteratio": 3.5
+      },
+      "scratch": "/tmp/simcds/qianl21/SKY130_SDM_100dB_20kHz/accuracy_20260922T100234Z/baseline",
+      "status": "running",
+      "worker_returncode": null,
+      "spectre_pid": 2634,
+      "run": "/tmp/simcds/qianl21/SKY130_SDM_100dB_20kHz/accuracy_20260922T100234Z/baseline/20260922T100235198485Z_full_tt_accuracy_baseline_320"
+    },
+    "half_step": {
+      "pid": 2498,
+      "settings": {
+        "reltol": 0.0001,
+        "vabstol": 1e-07,
+        "iabstol": 1e-12,
+        "maxstep": 5e-10,
+        "errpreset": "moderate",
+        "method": "gear2only",
+        "lteratio": 3.5
+      },
+      "scratch": "/tmp/simcds/qianl21/SKY130_SDM_100dB_20kHz/accuracy_20260922T100234Z/half_step",
+      "status": "running",
+      "worker_returncode": null,
+      "spectre_pid": 2624,
+      "run": "/tmp/simcds/qianl21/SKY130_SDM_100dB_20kHz/accuracy_20260922T100234Z/half_step/20260922T100235187604Z_full_tt_accuracy_half_step_320"
+    },
+    "tight_tolerance": {
+      "pid": 2499,
+      "settings": {
+        "reltol": 1e-05,
+        "vabstol": 1e-07,
+        "iabstol": 1e-12,
+        "maxstep": 5e-10,
+        "errpreset": "moderate",
+        "method": "gear2only",
+        "lteratio": 3.5
+      },
+      "scratch": "/tmp/simcds/qianl21/SKY130_SDM_100dB_20kHz/accuracy_20260922T100234Z/tight_tolerance",
+      "status": "running",
+      "worker_returncode": null,
+      "spectre_pid": 2711,
+      "run": "/tmp/simcds/qianl21/SKY130_SDM_100dB_20kHz/accuracy_20260922T100234Z/tight_tolerance/20260922T100235287144Z_full_tt_accuracy_tight_tolerance_320"
+    }
+  },
+  "updated_utc": "2026-09-22T10:03:14.916722Z"
+}

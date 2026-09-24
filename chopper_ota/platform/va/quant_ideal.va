@@ -1,0 +1,44 @@
+// Ideal 3-bit quantizer + thermometer DAC switch drive for the SDM platform.
+// Decision at the pq rising edge; thresholds (2k-8)*Vunit/G on V(sp,sn),
+// Vunit=(V(vp)-V(vn))/7, exactly as the transistor reference ladder.
+// e_k = p2 AND q_k, eb_k = p2 AND NOT q_k (analog product, edges follow p2).
+// Each decision is logged: time, code (0..7), V(sp,sn).
+`include "constants.vams"
+`include "disciplines.vams"
+module quant_ideal(pq, p2, sp, sn, vp, vn, e1, e2, e3, e4, e5, e6, e7, eb1, eb2, eb3, eb4, eb5, eb6, eb7);
+input pq, p2, sp, sn, vp, vn;
+output e1, e2, e3, e4, e5, e6, e7, eb1, eb2, eb3, eb4, eb5, eb6, eb7;
+electrical pq, p2, sp, sn, vp, vn, e1, e2, e3, e4, e5, e6, e7, eb1, eb2, eb3, eb4, eb5, eb6, eb7;
+parameter real G = 4.770064258619149;
+parameter real vth = 0.9;
+parameter string logfile = "codes.txt";
+integer fh, code, q1, q2, q3, q4, q5, q6, q7;
+real y, lsb;
+analog begin
+  @(initial_step) begin
+    fh = $fopen(logfile, "w");
+    q1 = 0; q2 = 0; q3 = 0; q4 = 0; q5 = 0; q6 = 0; q7 = 0;
+  end
+  @(cross(V(pq) - vth, +1, 1e-13)) begin
+    lsb = V(vp, vn) / 7.0;
+    y = V(sp, sn);
+    q1 = (y >= -6.0 * lsb / G);
+    q2 = (y >= -4.0 * lsb / G);
+    q3 = (y >= -2.0 * lsb / G);
+    q4 = (y >= 0.0);
+    q5 = (y >= 2.0 * lsb / G);
+    q6 = (y >= 4.0 * lsb / G);
+    q7 = (y >= 6.0 * lsb / G);
+    code = q1 + q2 + q3 + q4 + q5 + q6 + q7;
+    $fstrobe(fh, "%.15e %d %.17e %.17e", $abstime, code, y, lsb);
+  end
+  V(e1) <+ V(p2) * q1;  V(eb1) <+ V(p2) * (1 - q1);
+  V(e2) <+ V(p2) * q2;  V(eb2) <+ V(p2) * (1 - q2);
+  V(e3) <+ V(p2) * q3;  V(eb3) <+ V(p2) * (1 - q3);
+  V(e4) <+ V(p2) * q4;  V(eb4) <+ V(p2) * (1 - q4);
+  V(e5) <+ V(p2) * q5;  V(eb5) <+ V(p2) * (1 - q5);
+  V(e6) <+ V(p2) * q6;  V(eb6) <+ V(p2) * (1 - q6);
+  V(e7) <+ V(p2) * q7;  V(eb7) <+ V(p2) * (1 - q7);
+  @(final_step) $fclose(fh);
+end
+endmodule

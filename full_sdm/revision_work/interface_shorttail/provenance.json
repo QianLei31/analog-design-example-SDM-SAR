@@ -1,0 +1,17 @@
+{
+  "pdk": "E:\\Qoder_proj\\sky130_pdk\\sky130\\continuous\\sky130.lib.spice",
+  "reference_repository": "E:/Qoder_proj/analog-design-bench",
+  "reference_tasks": [
+    "sky130-telescopic-cascode-ota-pvt-fix",
+    "sky130-bootstrap-sampler-fft",
+    "sky130-flash-adc-3bit-pvt"
+  ],
+  "reference_content_license": "CC BY-NC 4.0; original repository LICENSES applies",
+  "not_used": [
+    "multitanh input stage",
+    "56 pF input shunt workaround",
+    "behavioral integrators",
+    "ideal DUT quantizer",
+    "ideal DUT switches"
+  ]
+}

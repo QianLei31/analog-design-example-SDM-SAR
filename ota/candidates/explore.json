@@ -1,0 +1,42 @@
+[
+  {
+    "corner": "tt",
+    "supply_V": 1.8,
+    "temperature_C": 27,
+    "gain_dB": 69.37412305158674,
+    "UGB_MHz": 20.20417728239289,
+    "unity_PM_deg": 87.63322338149251,
+    "feedback_crossover_MHz": 8.83497989768344,
+    "feedback_PM_deg": 89.00291867069923,
+    "power_mW": 0.4569656365151,
+    "output_cm_V": 0.899924902019,
+    "output_diff_V": 1.139977001685e-11,
+    "CT_input_noise_10Hz_20kHz_uV": 8.33326269080948,
+    "noise_1kHz_nV_sqrtHz": 98.30276013437,
+    "noise_100kHz_nV_sqrtHz": 15.70854328887,
+    "effective_load_pF_per_side": 11.490414275190535,
+    "beta": 0.4375987367833309,
+    "seconds": 1.7349999999860302,
+    "candidate": "long2.spi"
+  },
+  {
+    "corner": "tt",
+    "supply_V": 1.8,
+    "temperature_C": 27,
+    "gain_dB": 70.4425747403142,
+    "UGB_MHz": 21.005994221413943,
+    "unity_PM_deg": 82.46227121151567,
+    "feedback_crossover_MHz": 9.153672560777878,
+    "feedback_PM_deg": 86.74252647517545,
+    "power_mW": 0.4590139142011,
+    "output_cm_V": 0.8999318899242,
+    "output_diff_V": 1.458260179277e-09,
+    "CT_input_noise_10Hz_20kHz_uV": 4.287402964617722,
+    "noise_1kHz_nV_sqrtHz": 49.94434632707,
+    "noise_100kHz_nV_sqrtHz": 9.902677853646999,
+    "effective_load_pF_per_side": 11.490414275190535,
+    "beta": 0.4375987367833309,
+    "seconds": 1.75,
+    "candidate": "long4.spi"
+  }
+]

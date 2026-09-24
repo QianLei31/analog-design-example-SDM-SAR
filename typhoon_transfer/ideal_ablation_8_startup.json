@@ -1,0 +1,79 @@
+{
+  "batch": "/project/BMI_SMIC180BCDM/qianl21/SKY130_SDM_100dB_20kHz/project/spectre/results/ideal_ablation_20260923T102514Z",
+  "checks": [
+    {
+      "case": "ideal_ota1",
+      "status": "smoke_running",
+      "spectre_pid": 27755,
+      "alive": true,
+      "matches_variant": true,
+      "errors": [],
+      "last_saved_s": 1.5121875e-06
+    },
+    {
+      "case": "ideal_all_otas",
+      "status": "smoke_running",
+      "spectre_pid": 27686,
+      "alive": true,
+      "matches_variant": true,
+      "errors": [],
+      "last_saved_s": 2.098125e-06
+    },
+    {
+      "case": "ideal_samplers",
+      "status": "smoke_running",
+      "spectre_pid": 27754,
+      "alive": true,
+      "matches_variant": true,
+      "errors": [],
+      "last_saved_s": 1.5121875e-06
+    },
+    {
+      "case": "ideal_comparator_cores",
+      "status": "smoke_running",
+      "spectre_pid": 27752,
+      "alive": true,
+      "matches_variant": true,
+      "errors": [],
+      "last_saved_s": 1.9028125e-06
+    },
+    {
+      "case": "ideal_feedback_switches",
+      "status": "smoke_running",
+      "spectre_pid": 27750,
+      "alive": true,
+      "matches_variant": true,
+      "errors": [],
+      "last_saved_s": 1.5121875e-06
+    },
+    {
+      "case": "ideal_all_sc_switches",
+      "status": "smoke_running",
+      "spectre_pid": 27749,
+      "alive": true,
+      "matches_variant": true,
+      "errors": [],
+      "last_saved_s": 7.309374999999999e-07
+    },
+    {
+      "case": "ideal_otas_and_sc",
+      "status": "smoke_running",
+      "spectre_pid": 27751,
+      "alive": true,
+      "matches_variant": true,
+      "errors": [],
+      "last_saved_s": 7.309374999999999e-07
+    },
+    {
+      "case": "ideal_analog_chain",
+      "status": "smoke_running",
+      "spectre_pid": 27753,
+      "alive": true,
+      "matches_variant": true,
+      "errors": [],
+      "last_saved_s": 7.309374999999999e-07
+    }
+  ],
+  "future_long_roots_are_distinct": true,
+  "original_model_sha256": "78a5a18604c109769365e26498a9ee572846a9393da4b8510cedce50e5116719"
+}

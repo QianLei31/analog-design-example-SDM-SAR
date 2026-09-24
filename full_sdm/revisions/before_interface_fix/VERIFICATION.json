@@ -1,0 +1,2816 @@
+{
+  "source_sha256": "99493260b1f07dcde370f2cee3deebfaaa37764a52d7d3b14736a80b1c031556",
+  "compiled_sha256": "fd46820db4ee03a3b77c99cd5d086b3e785e87cdfd3a69f841619aa60480eb48",
+  "status": "Complete transistor-level core; loaded quantizer threshold check FAILED; 100 dB SNDR NOT verified.",
+  "failed_checks": [
+    "fast_loaded_quantizer_first_threshold_sweep_1a09e765e1",
+    "fast_loaded_quantizer_thresholds_efb6e2af3c"
+  ],
+  "current_netlist_test_results": [
+    {
+      "directory": "fast_bootstrap_terminal_stress_604fc2105b",
+      "metrics": {
+        "scope": "TT, 1.8V, 27C, input endpoints 0.7/0.9/1.1V, after first two clocks; no reliability pass/fail asserted",
+        "worst_by_terminal": {
+          "VGS": {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.986354419258
+          },
+          "VGD": {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_N",
+            "terminal": "VGD",
+            "max_abs_V": 1.834383184312
+          },
+          "VDS": {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 1.986354419258
+          }
+        },
+        "all_terminal_maxima": [
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XSAMPLE",
+            "terminal": "VGS",
+            "max_abs_V": 1.692284999178
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XSAMPLE",
+            "terminal": "VGD",
+            "max_abs_V": 1.692283941266
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XSAMPLE",
+            "terminal": "VDS",
+            "max_abs_V": 0.006320077372121
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_N",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_N",
+            "terminal": "VGD",
+            "max_abs_V": 1.813664365598
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_N",
+            "terminal": "VDS",
+            "max_abs_V": 1.81786861232
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_P",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_P",
+            "terminal": "VGD",
+            "max_abs_V": 1.813664365598
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_P",
+            "terminal": "VDS",
+            "max_abs_V": 1.8038290356
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.800257429171
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 0.7005959466413
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.8038290356
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.803789492143
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.688225124814
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.802223251321
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.803682194645
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 0.592374429906
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.569262582427
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.8038290356
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.803682194645
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.608942960872
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.803789492143
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.808262996915
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGS",
+            "max_abs_V": 1.779973623324
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGD",
+            "max_abs_V": 1.803642651188
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VDS",
+            "max_abs_V": 1.802223251321
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.692284999178
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.699274926529
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XINPUT_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 0.7067623425153
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.8038290356
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.803682194645
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 1.569262582427
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XSAMPLE",
+            "terminal": "VGS",
+            "max_abs_V": 1.686154476205
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XSAMPLE",
+            "terminal": "VGD",
+            "max_abs_V": 1.686153406717
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XSAMPLE",
+            "terminal": "VDS",
+            "max_abs_V": 0.006561040111888
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_N",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_N",
+            "terminal": "VGD",
+            "max_abs_V": 1.820247074351
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_N",
+            "terminal": "VDS",
+            "max_abs_V": 1.824512862037
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_P",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_P",
+            "terminal": "VGD",
+            "max_abs_V": 1.820247074351
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_P",
+            "terminal": "VDS",
+            "max_abs_V": 1.803829035847
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.800275220161
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 0.9005689652841
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.803829035847
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.803789492095
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.676971301739
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.802223251209
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.80368219472
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 0.7862160438981
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.743491869658
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.803829035847
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.80368219472
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.595037020966
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.803789492095
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.808249690161
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGS",
+            "max_abs_V": 1.772320328099
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGD",
+            "max_abs_V": 1.803642650967
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VDS",
+            "max_abs_V": 1.802223251209
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.686154476205
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.692877852702
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XINPUT_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 0.9051322098819
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.803829035847
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.80368219472
+          },
+          {
+            "stage": 1,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 1.743491869658
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XSAMPLE",
+            "terminal": "VGS",
+            "max_abs_V": 1.680091431769
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XSAMPLE",
+            "terminal": "VGD",
+            "max_abs_V": 1.680090287797
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XSAMPLE",
+            "terminal": "VDS",
+            "max_abs_V": 0.006807650316857
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_N",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_N",
+            "terminal": "VGD",
+            "max_abs_V": 1.825943150521
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_N",
+            "terminal": "VDS",
+            "max_abs_V": 1.830887542273
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_P",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_P",
+            "terminal": "VGD",
+            "max_abs_V": 1.825943150521
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_P",
+            "terminal": "VDS",
+            "max_abs_V": 1.803829035582
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.800293530713
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.100518227847
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.803829035582
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.80378949161
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.668495173217
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.802223250208
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.803682193923
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 0.9800868972321
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.918512116885
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.803829035582
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.803682193923
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.585515222587
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.80378949161
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.808236244466
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGS",
+            "max_abs_V": 1.776147218542
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGD",
+            "max_abs_V": 1.803642649951
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VDS",
+            "max_abs_V": 1.802223250208
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.680091431769
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.688446603383
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XINPUT_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.103483058952
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.803829035582
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.803682193923
+          },
+          {
+            "stage": 1,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 1.918512116885
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XSAMPLE",
+            "terminal": "VGS",
+            "max_abs_V": 1.69061857225
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XSAMPLE",
+            "terminal": "VGD",
+            "max_abs_V": 1.69061767611
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XSAMPLE",
+            "terminal": "VDS",
+            "max_abs_V": 0.004085595927344
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_N",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_N",
+            "terminal": "VGD",
+            "max_abs_V": 1.820283242287
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_N",
+            "terminal": "VDS",
+            "max_abs_V": 1.820283242287
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_P",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_P",
+            "terminal": "VGD",
+            "max_abs_V": 1.820283242287
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_P",
+            "terminal": "VDS",
+            "max_abs_V": 1.804226486899
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.80022497003
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 0.7006204070893
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.804226486899
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804170472327
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.718251519011
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.802404937296
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804038503951
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 0.5907032744806
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.62114554676
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804226486899
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.804038503951
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.644870953359
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.804170472327
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.812521424128
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGS",
+            "max_abs_V": 1.779984296407
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGD",
+            "max_abs_V": 1.803982489379
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VDS",
+            "max_abs_V": 1.802404937296
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.69061857225
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.697165106236
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XINPUT_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 0.7088609960159
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.804226486899
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804038503951
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 1.62114554676
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XSAMPLE",
+            "terminal": "VGS",
+            "max_abs_V": 1.68448464055
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XSAMPLE",
+            "terminal": "VGD",
+            "max_abs_V": 1.684483740372
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XSAMPLE",
+            "terminal": "VDS",
+            "max_abs_V": 0.004233293761069
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_N",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_N",
+            "terminal": "VGD",
+            "max_abs_V": 1.827009274336
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_N",
+            "terminal": "VDS",
+            "max_abs_V": 1.827009274336
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_P",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_P",
+            "terminal": "VGD",
+            "max_abs_V": 1.827009274336
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_P",
+            "terminal": "VDS",
+            "max_abs_V": 1.804226481146
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.800239319919
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 0.9005842002391
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.804226481146
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804170466603
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.708210599263
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.80240492682
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804038494449
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 0.7845324813189
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.796508210831
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804226481146
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.804038494449
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.632713809804
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.804170466603
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.812505672477
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGS",
+            "max_abs_V": 1.773052698774
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGD",
+            "max_abs_V": 1.803982479907
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VDS",
+            "max_abs_V": 1.80240492682
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.68448464055
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.691346144553
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XINPUT_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 0.9073032130593
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.804226481146
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804038494449
+          },
+          {
+            "stage": 2,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 1.796508210831
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XSAMPLE",
+            "terminal": "VGS",
+            "max_abs_V": 1.678416248795
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XSAMPLE",
+            "terminal": "VGD",
+            "max_abs_V": 1.678415299306
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XSAMPLE",
+            "terminal": "VDS",
+            "max_abs_V": 0.004384365874104
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_N",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_N",
+            "terminal": "VGD",
+            "max_abs_V": 1.832348366485
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_N",
+            "terminal": "VDS",
+            "max_abs_V": 1.832348366485
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_P",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_P",
+            "terminal": "VGD",
+            "max_abs_V": 1.832348366485
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_P",
+            "terminal": "VDS",
+            "max_abs_V": 1.804226475548
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.800254504751
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.100535904555
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.804226475548
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804170461042
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.701104280412
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.802404916594
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804038485209
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 0.9784055191146
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.97266613356
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804226475548
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.804038485209
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.6244675092
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.804170461042
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.812489839065
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGS",
+            "max_abs_V": 1.779506620918
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGD",
+            "max_abs_V": 1.803982470703
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VDS",
+            "max_abs_V": 1.802404916594
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.678416248795
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.687006813735
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XINPUT_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.105932831138
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.804226475548
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804038485209
+          },
+          {
+            "stage": 2,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 1.97266613356
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XSAMPLE",
+            "terminal": "VGS",
+            "max_abs_V": 1.6890975042
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XSAMPLE",
+            "terminal": "VGD",
+            "max_abs_V": 1.689096377307
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XSAMPLE",
+            "terminal": "VDS",
+            "max_abs_V": 0.007766383928695
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_N",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_N",
+            "terminal": "VGD",
+            "max_abs_V": 1.823178308121
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_N",
+            "terminal": "VDS",
+            "max_abs_V": 1.823178308121
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_P",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_P",
+            "terminal": "VGD",
+            "max_abs_V": 1.823178308121
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XCLK_INV_P",
+            "terminal": "VDS",
+            "max_abs_V": 1.804864840335
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.80183198777
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 0.700642699135
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.804864840335
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804808160858
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.732992157513
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.802786673718
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804620401893
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 0.5891806915976
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.632850533085
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804864840335
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.804620401893
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.667910949904
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.804808160858
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.8137720901
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGS",
+            "max_abs_V": 1.778536905806
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGD",
+            "max_abs_V": 1.804563722417
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VDS",
+            "max_abs_V": 1.802786673718
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.6890975042
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.696009759259
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XINPUT_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 0.7073225385547
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.804864840335
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804620401893
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.7,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 1.632850533085
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XSAMPLE",
+            "terminal": "VGS",
+            "max_abs_V": 1.682923752497
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XSAMPLE",
+            "terminal": "VGD",
+            "max_abs_V": 1.682922622748
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XSAMPLE",
+            "terminal": "VDS",
+            "max_abs_V": 0.008079162818026
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_N",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_N",
+            "terminal": "VGD",
+            "max_abs_V": 1.829300231306
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_N",
+            "terminal": "VDS",
+            "max_abs_V": 1.829300231306
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_P",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_P",
+            "terminal": "VGD",
+            "max_abs_V": 1.829300231306
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XCLK_INV_P",
+            "terminal": "VDS",
+            "max_abs_V": 1.804864835264
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804386232111
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 0.9006063186102
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.804864835264
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804808155965
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.722633301693
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.802786664148
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804620393462
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 0.7829683351427
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.809060804499
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804864835264
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.804620393462
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.655460725984
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.804808155965
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.813759721993
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGS",
+            "max_abs_V": 1.774022587619
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGD",
+            "max_abs_V": 1.804563714163
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VDS",
+            "max_abs_V": 1.802786664148
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.682923752497
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.690381761832
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XINPUT_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 0.9054121822107
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.804864835264
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804620393462
+          },
+          {
+            "stage": 3,
+            "Vin_V": 0.9,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 1.809060804499
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XSAMPLE",
+            "terminal": "VGS",
+            "max_abs_V": 1.676819051564
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XSAMPLE",
+            "terminal": "VGD",
+            "max_abs_V": 1.676817829829
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XSAMPLE",
+            "terminal": "VDS",
+            "max_abs_V": 0.008393723176675
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_N",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_N",
+            "terminal": "VGD",
+            "max_abs_V": 1.834383184312
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_N",
+            "terminal": "VDS",
+            "max_abs_V": 1.834383184312
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_P",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_P",
+            "terminal": "VGD",
+            "max_abs_V": 1.834383184312
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XCLK_INV_P",
+            "terminal": "VDS",
+            "max_abs_V": 1.80486482874
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.8
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804047449645
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOT_CAP_DISCHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.10055987488
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.80486482874
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.804808149571
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.715005362291
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.802786652089
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804620382595
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 0.9768074931954
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGS",
+            "max_abs_V": 1.986354419258
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VGD",
+            "max_abs_V": 1.80486482874
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_PRECHARGE",
+            "terminal": "VDS",
+            "max_abs_V": 1.804620382595
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.64680217807
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.804808149571
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XGATE_CONTROL_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.813748148744
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGS",
+            "max_abs_V": 1.784176506912
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VGD",
+            "max_abs_V": 1.804563703426
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_GATE_TRANSFER",
+            "terminal": "VDS",
+            "max_abs_V": 1.802786652089
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGS",
+            "max_abs_V": 1.676819051564
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XINPUT_TRACK",
+            "terminal": "VGD",
+            "max_abs_V": 1.685992213312
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XINPUT_TRACK",
+            "terminal": "VDS",
+            "max_abs_V": 1.104047449645
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGS",
+            "max_abs_V": 1.80486482874
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VGD",
+            "max_abs_V": 1.804620382595
+          },
+          {
+            "stage": 3,
+            "Vin_V": 1.1,
+            "device": "XBOOTSTRAP_OFF_CLAMP",
+            "terminal": "VDS",
+            "max_abs_V": 1.986354419258
+          }
+        ],
+        "elapsed_s": 3.5
+      }
+    },
+    {
+      "directory": "fast_clocks_4338fe117f",
+      "metrics": {
+        "overlap": false,
+        "phi1_rise_ns": [
+          1188.454375833,
+          1383.7668758329999,
+          1579.079375833,
+          1774.3918758329999,
+          1969.704375833
+        ],
+        "sum_rise_ns": [
+          1080.521792583,
+          1275.834292583,
+          1471.146792583,
+          1666.459292583,
+          1861.771792583
+        ],
+        "quant_rise_ns": [
+          1083.6752605979998,
+          1278.987760598,
+          1474.300260598,
+          1669.612760598,
+          1864.925260598
+        ],
+        "phi2_rise_ns": [
+          1090.944817857,
+          1286.2573178569999,
+          1481.569817857,
+          1676.882317857,
+          1872.1948178569999
+        ],
+        "seconds": 7.7810000000172295
+      }
+    },
+    {
+      "directory": "fast_dwa_ba90b784a2",
+      "metrics": {
+        "all_passed": true,
+        "seconds": 18.46799999999348,
+        "checks": [
+          {
+            "code": 0,
+            "expected_pointer": 0,
+            "actual_pointer": 0,
+            "units": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "passed": true
+          },
+          {
+            "code": 1,
+            "expected_pointer": 0,
+            "actual_pointer": 0,
+            "units": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "passed": true
+          },
+          {
+            "code": 7,
+            "expected_pointer": 1,
+            "actual_pointer": 1,
+            "units": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "passed": true
+          },
+          {
+            "code": 2,
+            "expected_pointer": 1,
+            "actual_pointer": 1,
+            "units": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "passed": true
+          },
+          {
+            "code": 4,
+            "expected_pointer": 3,
+            "actual_pointer": 3,
+            "units": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "passed": true
+          },
+          {
+            "code": 3,
+            "expected_pointer": 0,
+            "actual_pointer": 0,
+            "units": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "passed": true
+          },
+          {
+            "code": 6,
+            "expected_pointer": 3,
+            "actual_pointer": 3,
+            "units": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "passed": true
+          },
+          {
+            "code": 5,
+            "expected_pointer": 2,
+            "actual_pointer": 2,
+            "units": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "passed": true
+          },
+          {
+            "code": 1,
+            "expected_pointer": 0,
+            "actual_pointer": 0,
+            "units": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "passed": true
+          },
+          {
+            "code": 1,
+            "expected_pointer": 1,
+            "actual_pointer": 1,
+            "units": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "passed": true
+          },
+          {
+            "code": 1,
+            "expected_pointer": 2,
+            "actual_pointer": 2,
+            "units": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "passed": true
+          },
+          {
+            "code": 7,
+            "expected_pointer": 3,
+            "actual_pointer": 3,
+            "units": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "passed": true
+          },
+          {
+            "code": 0,
+            "expected_pointer": 3,
+            "actual_pointer": 3,
+            "units": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "passed": true
+          },
+          {
+            "code": 4,
+            "expected_pointer": 3,
+            "actual_pointer": 3,
+            "units": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "passed": true
+          },
+          {
+            "code": 6,
+            "expected_pointer": 0,
+            "actual_pointer": 0,
+            "units": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "passed": true
+          },
+          {
+            "code": 2,
+            "expected_pointer": 6,
+            "actual_pointer": 6,
+            "units": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "directory": "fast_extended_320_20000Hz_klu_t4_c2be52c516",
+      "metrics": {
+        "samples_after_discard": 256,
+        "input_frequency_Hz": 20000.0,
+        "input_peak_V": 0.4,
+        "post_reset_clock_cycles": 320,
+        "valid_thermometer_fraction": 1.0,
+        "monotonic_fraction": 1.0,
+        "binary_consistency_fraction": 1.0,
+        "code_range": [
+          1,
+          6
+        ],
+        "state_peak_V": [
+          0.2111194599431,
+          0.3401027236272,
+          0.6640538075921
+        ],
+        "sampled_state_peak_V": [
+          0.18004758881322225,
+          0.3014074088115062,
+          0.6288809951799723
+        ],
+        "mean_CM_V": [
+          0.8999265940909733,
+          0.8996695194748409,
+          0.8999061206173237
+        ],
+        "core_power_mW": 0.6768755456640837,
+        "reference_power_mW": 0.03964594928727299,
+        "state_last_quarter_peak_V": [
+          0.18004758881322225,
+          0.24732395757871573,
+          0.5660295970552511
+        ],
+        "SNDR_dB": null,
+        "SNDR_note": "Insufficient in-band FFT resolution; this is a functional transient.",
+        "elapsed_s": 2148.0779999999795,
+        "folder": "E:\\analog_Design\\sdm_100dB_20kHz\\full_sdm\\results\\fast_extended_320_20000Hz_klu_t4_c2be52c516",
+        "reltol": 0.0001
+      }
+    },
+    {
+      "directory": "fast_full_tt_32_b4ec9d4d27",
+      "metrics": {
+        "cycles": 32,
+        "input_peak_V": 0.4,
+        "input_frequency_Hz": 20000.0,
+        "samples": 22,
+        "valid_fraction": 1.0,
+        "monotonic_fraction": 1.0,
+        "code_min": 3,
+        "code_max": 5,
+        "state_peaks_V": [
+          0.1818508044139,
+          0.3276948899316,
+          0.3898687949841
+        ],
+        "cm_mean_V": [
+          0.898713992256888,
+          0.8894502932268662,
+          0.8994617666113419
+        ],
+        "core_power_mW": 0.6813352661378195,
+        "reference_power_mW": 0.04089508962007394,
+        "seconds": 559.390000000014
+      }
+    },
+    {
+      "directory": "fast_integrator_pulses_8a6b082ffe",
+      "metrics": {
+        "scope": "TT; actual MOS SC cells; independent input pulses; output loads 3/1/0.15pF approximate downstream loads, not full-loop data",
+        "integrators": [
+          {
+            "stage": 1,
+            "ideal_increment_V": 0.025,
+            "positive_increment_V": 0.022689445984917518,
+            "negative_increment_V": -0.02274196647286275,
+            "positive_increment_ratio": 0.9075778393967007,
+            "following_zero_input_cycle_drift_V": 8.094949292490605e-05,
+            "peak_state_V": 0.09084083623095
+          },
+          {
+            "stage": 2,
+            "ideal_increment_V": 0.09590549072001198,
+            "positive_increment_V": 0.07590541555666949,
+            "negative_increment_V": -0.07615290758741615,
+            "positive_increment_ratio": 0.7914605825673628,
+            "following_zero_input_cycle_drift_V": -0.0001372908189864186,
+            "peak_state_V": 0.08756764833535
+          },
+          {
+            "stage": 3,
+            "ideal_increment_V": 0.025098485341187856,
+            "positive_increment_V": 0.023868252207518797,
+            "negative_increment_V": -0.02391707392339927,
+            "positive_increment_ratio": 0.950983769859204,
+            "following_zero_input_cycle_drift_V": -3.564000589855246e-05,
+            "peak_state_V": 0.03688158552728
+          }
+        ],
+        "elapsed_s": 149.7029999999795
+      }
+    },
+    {
+      "directory": "fast_klu_equivalence_32_3834a45e66",
+      "metrics": {
+        "seconds": 414.81199999997625,
+        "decoded_codes_equal": true,
+        "max_state_difference_V": 4.632957597416887e-05,
+        "max_CM_difference_V": 2.909022531372152e-05,
+        "result_folder": "E:\\analog_Design\\sdm_100dB_20kHz\\full_sdm\\results\\fast_klu_equivalence_32_3834a45e66",
+        "old_seconds": 559.375
+      }
+    },
+    {
+      "directory": "fast_loaded_quantizer_first_threshold_sweep_1a09e765e1",
+      "metrics": {
+        "scope": "Real MOS passive sum and quantizer; upstream states externally held at zero differential; TT",
+        "all_passed": false,
+        "points": [
+          {
+            "unscaled_sum_V": 0.22,
+            "expected_code": 4,
+            "actual_thermometer_count": 4,
+            "binary_code": 4,
+            "sampled_sum_diff_V": 0.043819033651772754,
+            "sampled_sum_CM_V": 0.8768874598176534,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": 0.24,
+            "expected_code": 5,
+            "actual_thermometer_count": 4,
+            "binary_code": 4,
+            "sampled_sum_diff_V": 0.04780115534571705,
+            "sampled_sum_CM_V": 0.8768756941535307,
+            "passed": false
+          },
+          {
+            "unscaled_sum_V": 0.26,
+            "expected_code": 5,
+            "actual_thermometer_count": 4,
+            "binary_code": 4,
+            "sampled_sum_diff_V": 0.05178307406516136,
+            "sampled_sum_CM_V": 0.8768612408709018,
+            "passed": false
+          },
+          {
+            "unscaled_sum_V": 0.28,
+            "expected_code": 5,
+            "actual_thermometer_count": 4,
+            "binary_code": 4,
+            "sampled_sum_diff_V": 0.055764588670796145,
+            "sampled_sum_CM_V": 0.8768452731375236,
+            "passed": false
+          },
+          {
+            "unscaled_sum_V": 0.30000000000000004,
+            "expected_code": 5,
+            "actual_thermometer_count": 5,
+            "binary_code": 5,
+            "sampled_sum_diff_V": 0.05973812090732278,
+            "sampled_sum_CM_V": 0.8768091636792079,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": 0.32,
+            "expected_code": 5,
+            "actual_thermometer_count": 5,
+            "binary_code": 5,
+            "sampled_sum_diff_V": 0.06372329694801093,
+            "sampled_sum_CM_V": 0.8768120436874536,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": 0.34,
+            "expected_code": 5,
+            "actual_thermometer_count": 5,
+            "binary_code": 5,
+            "sampled_sum_diff_V": 0.06770391205222104,
+            "sampled_sum_CM_V": 0.8767963302102244,
+            "passed": true
+          }
+        ],
+        "elapsed_s": 109.09299999999348
+      }
+    },
+    {
+      "directory": "fast_loaded_quantizer_thresholds_efb6e2af3c",
+      "metrics": {
+        "scope": "Real MOS passive sum and quantizer; upstream states externally held at zero differential; TT",
+        "all_passed": false,
+        "points": [
+          {
+            "unscaled_sum_V": -0.7007142857142858,
+            "expected_code": 0,
+            "actual_thermometer_count": 1,
+            "binary_code": 1,
+            "sampled_sum_diff_V": -0.13944525749375258,
+            "sampled_sum_CM_V": 0.8764336823268607,
+            "passed": false
+          },
+          {
+            "unscaled_sum_V": -0.6707142857142858,
+            "expected_code": 1,
+            "actual_thermometer_count": 1,
+            "binary_code": 1,
+            "sampled_sum_diff_V": -0.13348103835979896,
+            "sampled_sum_CM_V": 0.8764660920154299,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": -0.4721428571428572,
+            "expected_code": 1,
+            "actual_thermometer_count": 2,
+            "binary_code": 2,
+            "sampled_sum_diff_V": -0.09399509594575439,
+            "sampled_sum_CM_V": 0.8766743590066362,
+            "passed": false
+          },
+          {
+            "unscaled_sum_V": -0.44214285714285717,
+            "expected_code": 2,
+            "actual_thermometer_count": 2,
+            "binary_code": 2,
+            "sampled_sum_diff_V": -0.08802748436370089,
+            "sampled_sum_CM_V": 0.8767038970537322,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": -0.2435714285714286,
+            "expected_code": 2,
+            "actual_thermometer_count": 3,
+            "binary_code": 3,
+            "sampled_sum_diff_V": -0.048512367631683095,
+            "sampled_sum_CM_V": 0.8768728292212005,
+            "passed": false
+          },
+          {
+            "unscaled_sum_V": -0.21357142857142858,
+            "expected_code": 3,
+            "actual_thermometer_count": 3,
+            "binary_code": 3,
+            "sampled_sum_diff_V": -0.0425389712706834,
+            "sampled_sum_CM_V": 0.8768913800910976,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": -0.015,
+            "expected_code": 3,
+            "actual_thermometer_count": 3,
+            "binary_code": 3,
+            "sampled_sum_diff_V": -0.0029867688906162204,
+            "sampled_sum_CM_V": 0.8769616013735945,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": 0.015,
+            "expected_code": 4,
+            "actual_thermometer_count": 4,
+            "binary_code": 4,
+            "sampled_sum_diff_V": 0.0029866760141880055,
+            "sampled_sum_CM_V": 0.8769610335500133,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": 0.21357142857142858,
+            "expected_code": 4,
+            "actual_thermometer_count": 4,
+            "binary_code": 4,
+            "sampled_sum_diff_V": 0.042538848953252884,
+            "sampled_sum_CM_V": 0.8768913496847244,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": 0.2435714285714286,
+            "expected_code": 5,
+            "actual_thermometer_count": 4,
+            "binary_code": 4,
+            "sampled_sum_diff_V": 0.048512131166715156,
+            "sampled_sum_CM_V": 0.8768726103128027,
+            "passed": false
+          },
+          {
+            "unscaled_sum_V": 0.44214285714285717,
+            "expected_code": 5,
+            "actual_thermometer_count": 5,
+            "binary_code": 5,
+            "sampled_sum_diff_V": 0.08802747942341582,
+            "sampled_sum_CM_V": 0.8767038131681604,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": 0.4721428571428572,
+            "expected_code": 6,
+            "actual_thermometer_count": 5,
+            "binary_code": 5,
+            "sampled_sum_diff_V": 0.09399528577565153,
+            "sampled_sum_CM_V": 0.8766735926734963,
+            "passed": false
+          },
+          {
+            "unscaled_sum_V": 0.6707142857142858,
+            "expected_code": 6,
+            "actual_thermometer_count": 6,
+            "binary_code": 6,
+            "sampled_sum_diff_V": 0.13348105291908552,
+            "sampled_sum_CM_V": 0.8764665010850178,
+            "passed": true
+          },
+          {
+            "unscaled_sum_V": 0.7007142857142858,
+            "expected_code": 7,
+            "actual_thermometer_count": 6,
+            "binary_code": 6,
+            "sampled_sum_diff_V": 0.1394449456915703,
+            "sampled_sum_CM_V": 0.8764335032668414,
+            "passed": false
+          }
+        ],
+        "elapsed_s": 217.5470000000205
+      }
+    },
+    {
+      "directory": "fast_quantizer_7e83a88d35",
+      "metrics": {
+        "levels": [
+          {
+            "input_V": -0.78,
+            "thermometer_count": 0,
+            "binary_code": 0,
+            "expected": 0,
+            "valid": true
+          },
+          {
+            "input_V": -0.6,
+            "thermometer_count": 1,
+            "binary_code": 1,
+            "expected": 1,
+            "valid": true
+          },
+          {
+            "input_V": -0.37,
+            "thermometer_count": 2,
+            "binary_code": 2,
+            "expected": 2,
+            "valid": true
+          },
+          {
+            "input_V": -0.13,
+            "thermometer_count": 3,
+            "binary_code": 3,
+            "expected": 3,
+            "valid": true
+          },
+          {
+            "input_V": 0.13,
+            "thermometer_count": 4,
+            "binary_code": 4,
+            "expected": 4,
+            "valid": true
+          },
+          {
+            "input_V": 0.37,
+            "thermometer_count": 5,
+            "binary_code": 5,
+            "expected": 5,
+            "valid": true
+          },
+          {
+            "input_V": 0.6,
+            "thermometer_count": 6,
+            "binary_code": 6,
+            "expected": 6,
+            "valid": true
+          },
+          {
+            "input_V": 0.78,
+            "thermometer_count": 7,
+            "binary_code": 7,
+            "expected": 7,
+            "valid": true
+          }
+        ],
+        "all_passed": true,
+        "seconds": 24.92200000002049
+      }
+    }
+  ],
+  "additional_full_record_checks": {
+    "binary_equals_thermometer_count": true,
+    "time_weighted_CM_V": [
+      0.8998717981091434,
+      0.8996628853782794,
+      0.8999058082763512
+    ],
+    "sample_integrate_no_overlap": true,
+    "input_frequency_Hz": 20000
+  },
+  "not_verified": [
+    "long-record full-circuit SNDR",
+    "sampled intrinsic noise",
+    "closed-loop periodic/CMFB stability margin",
+    "all-circuit PVT",
+    "device/capacitor mismatch",
+    "all bootstrap device terminal stress",
+    "layout and extraction"
+  ],
+  "historical_note": "fast_full_tt_64_1b17c768ca used the preceding OTA1 geometry and 50uA reference. Do not quote as the current design."
+}

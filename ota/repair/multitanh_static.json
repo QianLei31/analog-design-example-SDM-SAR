@@ -1,0 +1,92 @@
+[
+  {
+    "tag": "mt_k4.45_c0",
+    "ratio": 4.45,
+    "center_weight": 0,
+    "gm0_S": 0.0009904729431215668,
+    "c3_over_c1": -0.24623272216439812,
+    "c5_over_c1": -674.8707038007116,
+    "relative_rms_nonlinearity_70mV": 0.007930496123327139
+  },
+  {
+    "tag": "mt_k7_c0.15",
+    "ratio": 7,
+    "center_weight": 0.15,
+    "gm0_S": 0.0008635122267100329,
+    "c3_over_c1": -0.21295692355983228,
+    "c5_over_c1": -318.2542030450404,
+    "relative_rms_nonlinearity_70mV": 0.004183534631605047
+  },
+  {
+    "tag": "mt_k7_c0.25",
+    "ratio": 7,
+    "center_weight": 0.25,
+    "gm0_S": 0.0009561448881626433,
+    "c3_over_c1": -7.9274903926030476,
+    "c5_over_c1": 73.30022209325014,
+    "relative_rms_nonlinearity_70mV": 0.02467483055609603
+  },
+  {
+    "tag": "mt_k7_c0.35",
+    "ratio": 7,
+    "center_weight": 0.35,
+    "gm0_S": 0.0010477607313852482,
+    "c3_over_c1": -14.201770708238834,
+    "c5_over_c1": 346.5361738450335,
+    "relative_rms_nonlinearity_70mV": 0.04151221604873515
+  },
+  {
+    "tag": "mt_k9_c0.15",
+    "ratio": 9,
+    "center_weight": 0.15,
+    "gm0_S": 0.000756183457919318,
+    "c3_over_c1": 2.4629283548085765,
+    "c5_over_c1": -265.17435944466945,
+    "relative_rms_nonlinearity_70mV": 0.004943859576835682
+  },
+  {
+    "tag": "mt_k9_c0.25",
+    "ratio": 9,
+    "center_weight": 0.25,
+    "gm0_S": 0.0008610024398259585,
+    "c3_over_c1": -6.684347395698366,
+    "c5_over_c1": 149.7570143741867,
+    "relative_rms_nonlinearity_70mV": 0.019910093949804364
+  },
+  {
+    "tag": "mt_k9_c0.35",
+    "ratio": 9,
+    "center_weight": 0.35,
+    "gm0_S": 0.0009655313842297787,
+    "c3_over_c1": -13.795715475941108,
+    "c5_over_c1": 438.76326049084025,
+    "relative_rms_nonlinearity_70mV": 0.039301087883180263
+  },
+  {
+    "tag": "mt_k11_c0.15",
+    "ratio": 11,
+    "center_weight": 0.15,
+    "gm0_S": 0.0006799205521491378,
+    "c3_over_c1": 3.490129641238504,
+    "c5_over_c1": -175.580586445297,
+    "relative_rms_nonlinearity_70mV": 0.009086048185879485
+  },
+  {
+    "tag": "mt_k11_c0.25",
+    "ratio": 11,
+    "center_weight": 0.25,
+    "gm0_S": 0.0007938300702235928,
+    "c3_over_c1": -6.682910100643583,
+    "c5_over_c1": 244.346801469581,
+    "relative_rms_nonlinearity_70mV": 0.018883640947156496
+  },
+  {
+    "tag": "mt_k11_c0.35",
+    "ratio": 11,
+    "center_weight": 0.35,
+    "gm0_S": 0.0009074474380262823,
+    "c3_over_c1": -14.26892154525531,
+    "c5_over_c1": 544.9017419219877,
+    "relative_rms_nonlinearity_70mV": 0.03978346011008265
+  }
+]

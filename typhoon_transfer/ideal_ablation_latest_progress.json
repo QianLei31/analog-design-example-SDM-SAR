@@ -1,0 +1,151 @@
+{
+  "checked_utc": "2026-09-24T01:19:35.184682Z",
+  "batch": "/project/BMI_SMIC180BCDM/qianl21/SKY130_SDM_100dB_20kHz/project/spectre/results/ideal_ablation_20260923T102514Z",
+  "cases": [
+    {
+      "case": "ideal_ota1",
+      "status": "SNDR_running",
+      "elapsed_h": 14.740358208888889,
+      "alive": true,
+      "waveform_age_s": 18.73637628555298,
+      "last_time_us": 1532.3715624998629,
+      "progress_percent": 85.08448431426224,
+      "remaining_h_average": 2.5840204104195483,
+      "diagnostics": []
+    },
+    {
+      "case": "ideal_all_otas",
+      "status": "SNDR_running",
+      "elapsed_h": 14.774388174722223,
+      "alive": true,
+      "waveform_age_s": 17.066848278045654,
+      "last_time_us": 1505.0278124998658,
+      "progress_percent": 83.56623056634459,
+      "remaining_h_average": 2.9054665639602835,
+      "diagnostics": []
+    },
+    {
+      "case": "ideal_samplers",
+      "status": "SNDR_running",
+      "elapsed_h": 14.739959834166667,
+      "alive": true,
+      "waveform_age_s": 16.607070446014404,
+      "last_time_us": 1457.9574999998708,
+      "progress_percent": 80.95266518600062,
+      "remaining_h_average": 3.4681619124113476,
+      "diagnostics": [
+        "WARNING (SPECTRE-16780): LTE tolerance was temporarily relaxed to step over a discontinuity in the signal: xdut.XI1.samplen. Check the design or use '+diagnose' to get more information.",
+        "WARNING (SPECTRE-16780): LTE tolerance was temporarily relaxed to step over a discontinuity in the signal: xdut.XI1.samplep. Check the design or use '+diagnose' to get more information.",
+        "WARNING (SPECTRE-16780): LTE tolerance was temporarily relaxed to step over a discontinuity in the signal: xdut.XI1.samplen. Check the design or use '+diagnose' to get more information."
+      ]
+    },
+    {
+      "case": "ideal_comparator_cores",
+      "status": "SNDR_running",
+      "elapsed_h": 14.777894977222223,
+      "alive": true,
+      "waveform_age_s": 19.77087903022766,
+      "last_time_us": 1563.8168749998601,
+      "progress_percent": 86.83047612436759,
+      "remaining_h_average": 2.2413540662309,
+      "diagnostics": []
+    },
+    {
+      "case": "ideal_feedback_switches",
+      "status": "SNDR_running",
+      "elapsed_h": 14.748074625833334,
+      "alive": true,
+      "waveform_age_s": 7.304073810577393,
+      "last_time_us": 1464.402812499871,
+      "progress_percent": 81.3105392837241,
+      "remaining_h_average": 3.3898872617044717,
+      "diagnostics": [
+        "WARNING (SPECTRE-16780): LTE tolerance was temporarily relaxed to step over a discontinuity in the signal: xdut.XI1.XIN.MN:int_b. Check the design or use '+diagnose' to get more information.",
+        "WARNING (SPECTRE-16780): LTE tolerance was temporarily relaxed to step over a discontinuity in the signal: xdut.XI1.XIN.MN:int_b. Check the design or use '+diagnose' to get more information.",
+        "WARNING (SPECTRE-16780): LTE tolerance was temporarily relaxed to step over a discontinuity in the signal: xdut.XI1.XIN.MP:int_b. Check the design or use '+diagnose' to get more information.",
+        "WARNING (SPECTRE-16780): LTE tolerance was temporarily relaxed to step over a discontinuity in the signal: xdut.XI1.XIP.MN:int_b. Check the design or use '+diagnose' to get more information."
+      ]
+    },
+    {
+      "case": "ideal_all_sc_switches",
+      "status": "smoke_failed",
+      "smoke_returncode": 1,
+      "elapsed_s": 1136.5888792891055,
+      "log_tail": [
+        "",
+        "Licensing Information:",
+        "Lic Summary:",
+        "[18:44:11.001384] cdslmd servers: QINQIONG",
+        "[18:44:11.001384] Feature usage summary:",
+        "[18:44:11.016536]  Virtuoso_MMSIM_CPU_Accelerator  ",
+        "[18:44:11.256471]   Virtuoso_Acceler_Parallel_sc  ",
+        "",
+        "",
+        "Aggregate audit (6:44:11 PM, Wed Sep 23, 2026):",
+        "Time used: CPU = 2.22 ks (37m  1.9s), elapsed = 1.14 ks (18m  56.1s), util. = 196%.",
+        "Time spent in licensing: elapsed = 236 ms.",
+        "Peak memory used = 135 Mbytes.",
+        "Simulation started at: 6:25:15 PM, Wed Sep 23, 2026, ended at: 6:44:11 PM, Wed Sep 23, 2026, with elapsed time (wall clock): 1.14 ks (18m  56.1s).",
+        "spectre completes with 1 error, 11 warnings, and 11 notices."
+      ],
+      "last_smoke_time_us": 0.9262499999999999,
+      "first_errors": [
+        "ERROR (SPECTRE-16927): Cannot run the simulation because transient analysis has reached the maximum allowed number of timesteps with timestep size of 'minstep', in a period of 5% of stop time. Use the 'max_minstep_nonconv' option to adjust the maximum allowed number of convergence failures with 'minstep', and rerun the simulation."
+      ]
+    },
+    {
+      "case": "ideal_otas_and_sc",
+      "status": "smoke_failed",
+      "smoke_returncode": 1,
+      "elapsed_s": 89.41087709367275,
+      "log_tail": [
+        "Analysis `tran' was terminated prematurely due to an error.",
+        "Licensing Information:",
+        "Lic Summary:",
+        "[18:26:44.001432] cdslmd servers: QINQIONG",
+        "[18:26:44.001432] Feature usage summary:",
+        "[18:26:44.016584]  Virtuoso_MMSIM_CPU_Accelerator  ",
+        "[18:26:44.256519]   Virtuoso_Acceler_Parallel_sc  ",
+        "",
+        "",
+        "Aggregate audit (6:26:44 PM, Wed Sep 23, 2026):",
+        "Time used: CPU = 183 s (3m  3.1s), elapsed = 89 s (1m  29.0s), util. = 206%.",
+        "Time spent in licensing: elapsed = 433 ms.",
+        "Peak memory used = 130 Mbytes.",
+        "Simulation started at: 6:25:15 PM, Wed Sep 23, 2026, ended at: 6:26:44 PM, Wed Sep 23, 2026, with elapsed time (wall clock): 89 s (1m  29.0s).",
+        "spectre completes with 1 error, 6 warnings, and 6 notices."
+      ],
+      "last_smoke_time_us": 0.9262499999999999,
+      "first_errors": [
+        "ERROR (SPECTRE-16192): No convergence achieved with the minimum time step specified."
+      ]
+    },
+    {
+      "case": "ideal_analog_chain",
+      "status": "smoke_failed",
+      "smoke_returncode": 1,
+      "elapsed_s": 92.9706665519625,
+      "log_tail": [
+        "",
+        "Licensing Information:",
+        "Lic Summary:",
+        "[18:26:48.001464] cdslmd servers: QINQIONG",
+        "[18:26:48.001464] Feature usage summary:",
+        "[18:26:48.016616]  Virtuoso_MMSIM_CPU_Accelerator  ",
+        "[18:26:48.256551]   Virtuoso_Acceler_Parallel_sc  ",
+        "",
+        "",
+        "Aggregate audit (6:26:48 PM, Wed Sep 23, 2026):",
+        "Time used: CPU = 184 s (3m  4.2s), elapsed = 92.5 s (1m  32.5s), util. = 199%.",
+        "Time spent in licensing: elapsed = 535 ms.",
+        "Peak memory used = 133 Mbytes.",
+        "Simulation started at: 6:25:15 PM, Wed Sep 23, 2026, ended at: 6:26:48 PM, Wed Sep 23, 2026, with elapsed time (wall clock): 92.5 s (1m  32.5s).",
+        "spectre completes with 1 error, 5 warnings, and 11 notices."
+      ],
+      "last_smoke_time_us": 0.9262499999999999,
+      "first_errors": [
+        "ERROR (SPECTRE-16927): Cannot run the simulation because transient analysis has reached the maximum allowed number of timesteps with timestep size of 'minstep', in a period of 5% of stop time. Use the 'max_minstep_nonconv' option to adjust the maximum allowed number of convergence failures with 'minstep', and rerun the simulation."
+      ]
+    }
+  ]
+}

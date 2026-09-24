@@ -1,0 +1,53 @@
+# ---- 仿真数据 / 结果（本仓库只放代码与记录）----
+*.dat
+*.fig
+*.mat
+*.raw
+*.dc
+*.tran
+*.out
+*.csv
+*.gz
+*.log
+*.pid
+*console.txt
+*.before_fft_correction
+
+# 仿真运行目录与结果元数据
+results/
+*/results/
+metrics.json
+run_metadata.json
+summary.json
+analysis.json
+SNDR.json
+SNDR_DIAGNOSIS.json
+SIGNAL_ENERGY_CHECK.json
+spectrum_QA.json
+waveform_metrics.json
+over_1p95_diagnostics.json
+comparison_state_fit.json
+*_sweep.json
+verified_summary.json
+verification_summary.json
+
+# ---- 第三方工具 ----
+*/tools/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# ---- 临时 ----
+*.tmp
+*.bak

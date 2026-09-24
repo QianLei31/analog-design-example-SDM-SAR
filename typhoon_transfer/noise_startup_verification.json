@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-09-22T16:48:00.568997Z",
+  "job": "/project/BMI_SMIC180BCDM/qianl21/SKY130_SDM_100dB_20kHz/project/spectre/results/sndr_noise_8k_20260922T164704Z",
+  "status": "running",
+  "spectre_pid": 1253,
+  "process_alive": true,
+  "noise_settings": {
+    "noisefmax_Hz": 1000000000.0,
+    "noisefmin_Hz": 625.0,
+    "noiseseed": 20260922,
+    "noisescale": 1
+  },
+  "warnings_errors": [],
+  "last_saved_time_s": 1.5121875e-06,
+  "effective_maxstep": "1 ns",
+  "effective_noisefmax": "1 GHz",
+  "effective_noisefmin": "625 Hz",
+  "effective_noiseseed": "20260922"
+}

@@ -1,0 +1,10 @@
+{
+  "MOS": 1240,
+  "MIM": 253,
+  "R": 32,
+  "total_leaf_devices": 1525,
+  "source_sha256": "99493260b1f07dcde370f2cee3deebfaaa37764a52d7d3b14736a80b1c031556",
+  "all_subcircuit_pin_counts_correct": true,
+  "ideal_active_devices_in_DUT": false,
+  "note": "Connectivity audit only. MOS model wrappers/physical parasitics and layout are not expanded."
+}
